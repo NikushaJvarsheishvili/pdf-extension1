@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8" />
+<title>PDF Sentence Navigator</title>
+<link rel="stylesheet" href="viewer.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar__title">
+      <span class="dot"></span>
+      PDF Sentence Navigator
+    </div>
+
+    <div class="topbar__nav">
+      <button id="prevBtn" class="nav-btn" title="წინა წინადადება (Shift+Tab)">
+        ← <span>SHIFT+TAB</span>
+      </button>
+
+      <div class="counter">
+        <span id="sentIndex">0</span> / <span id="sentTotal">0</span>
+      </div>
+
+      <button id="nextBtn" class="nav-btn" title="შემდეგი წინადადება (Tab)">
+        <span>TAB</span> →
+      </button>
+
+      <label class="color-picker" title="მონიშვნის ფერი">
+        <input type="color" id="highlightColor" value="#ffc41e" />
+      </label>
+    </div>
+  </header>
+
+  <div id="progress" class="progress"><div id="progressBar"></div></div>
+
+  <main id="status" class="status" hidden></main>
+
+  <main id="pages" class="pages"></main>
+
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>
